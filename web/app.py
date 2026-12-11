@@ -18,6 +18,6 @@ def square():
 
 @app.route("/")
 def hello_world():
-    return "Hello from Flask !"
+    return "Hello from Flask and Jenkins!"
 if __name__ == '__main__':
     app.run(debug=True,host='0.0.0.0', port=5001)
